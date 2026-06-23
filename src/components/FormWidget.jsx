@@ -28,9 +28,6 @@ const timeOptions = [
 
     // White-label form identifier.
     formKey = "senior-living-contact",
-
-    // Lead source shown in your dashboard.
-    source = "webform",
   }) {
 
 
@@ -199,7 +196,7 @@ console.log("Generated reCAPTCHA token:", recaptchaToken);
           email: form.email,
           phone: form.phone,
 
-          source,
+          leadSourceId: 6,
           formKey,
           recaptchaToken,
           clientKey,
