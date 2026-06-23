@@ -18,7 +18,6 @@ window.WebSmartAssistantForm = function (config = {}) {
     target = "#wsa-form",
     clientKey = "evergreen-heights",
     formKey = "senior-living-contact",
-    source = "webform",
   } = config;
 
 
@@ -62,7 +61,6 @@ window.WebSmartAssistantForm = function (config = {}) {
     <FormWidget
       clientKey={clientKey}
       formKey={formKey}
-      source={source}
     />
   );
 };
